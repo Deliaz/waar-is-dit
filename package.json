@@ -1,13 +1,13 @@
 {
   "name": "waar-dit",
   "displayName": "Waar is dit?",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "description": "Waar bevindt zich dit postcode adres?",
   "author": "den",
   "packageManager": "npm@9.8.1",
   "scripts": {
     "dev": "plasmo dev",
-    "build": "plasmo build",
+    "build": "plasmo build --no-minify",
     "package": "plasmo package"
   },
   "dependencies": {
